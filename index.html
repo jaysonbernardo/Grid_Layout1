@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout1</title>
+    <style>
+      .container {
+        margin: 40px;
+        display: grid;
+        height: 90vh;
+        grid-gap: 10px;
+        grid-template-columns: 1fr 4fr;
+        grid-template-rows: 1fr 0.33fr 3fr 0.67fr;
+        grid-template-areas:
+        "header header"
+        "sidebar banner"
+        "sidebar main"
+        "sidebar footer";
+      }
+      .header {grid-area: header;}
+      .sidebar {grid-area: sidebar;}
+      .banner {grid-area: banner;}
+      .main {grid-area: main;}
+      .footer {grid-area: footer;}
+      .item {
+        display: grid;
+        place-items: center;
+        background-color: gold;
+        border: 0.5px solid black;
+        border-radius: 10px;
+        font-size: 25px;
+        font-weight: 400;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="item header">Header</div>
+      <div class="item sidebar">Sidebar</div>
+      <div class="item banner">Banner</div>
+      <div class="item content">Main</div>
+      <div class="item footer">Footer</div>
+    </div>
+  </body>
+</html>
